@@ -1,10 +1,10 @@
 # Hi, I'm Aneeca Farzana
 
-M.S. student in Civil Engineering at **New Mexico Tech**, based in Albuquerque, NM. My background is in structural engineering and finite element modeling, and I'm now focusing on **transportation safety and freight**.
+M.S. student in Civil Engineering at **New Mexico Tech**, based in Albuquerque, NM. My background is in Structural Engineering and finite element modeling. I hold a minor in Transportation Engineering and I'm now focusing on **transportation safety and analysis**.
 
-**Interests:** traffic safety analysis, crash data, freight transportation, GIS and spatial analysis
+**Interests:** traffic safety analysis, crash data, freight transportation, GIS and spatial analysis, finite element modeling, structural and mechanical behavior, fracture mechanics
 
-**Tools:** Python, MATLAB, ArcGIS, Abaqus CAE, LaTeX
+**Tools:** Python, MATLAB, ArcGIS, Abaqus CAE, LaTeX, COMSOL, ANSYS
 
 ## Projects
 
